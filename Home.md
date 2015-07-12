@@ -1,3 +1,1 @@
-Welcome to the web-site wiki!
-
-... oops, just testing :)
+Welcome to the official Project64 wiki.
